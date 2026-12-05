@@ -39,6 +39,16 @@ export default function TheHousePage() {
                 At dusk, climb to the roof terrace and listen to the call to prayer travel from minaret to minaret across the Medina. Zahra looks after the house: ask her the day before, and breakfast comes up to the roof or a Moroccan dinner is cooked at home.
               </p>
             </div>
+            <div className="mt-16 grid grid-cols-2 gap-[10px] md:pe-[12%]">
+              <figure>
+                <img src="/photos/courtyard.webp" alt="The courtyard open to the sky, a young tree in an old terracotta jar" className="block aspect-[3/4] w-full object-cover" />
+                <figcaption className="mt-3 text-[13px] text-ink">The courtyard</figcaption>
+              </figure>
+              <figure>
+                <img src="/photos/library.webp" alt="Shelves of books on the stairs" className="block aspect-[3/4] w-full object-cover" />
+                <figcaption className="mt-3 text-[13px] text-ink">Books on the stairs</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>

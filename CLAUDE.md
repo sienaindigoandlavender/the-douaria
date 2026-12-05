@@ -7,7 +7,7 @@ Jacqueline's house at 35 Derb Fhal Zefriti (owned by her). Its own site, not lin
 - Shares the riad Supabase (master_guests, douaria_rooms, settings) and PayPal account. Env: NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, PAYPAL_CLIENT_ID, PAYPAL_CLIENT_SECRET, (PAYPAL_WEBHOOK_ID), RESEND_API_KEY, MAIL_FROM, NEXT_PUBLIC_SITE_URL.
 - Emails (`lib/email.ts`) are Douaria-branded; MAIL_FROM falls back to bookings@riaddisiena.com until thedouaria.com is verified in Resend.
 - Look (Jacqueline, 6 Nov 2026): Riad di Siena's design, duplicated: limewash/tadelakt/straw/bejmat/night, the door-yellow button (`.btn-door`), Fraunces (`.house`) + Playfair + EB Garamond, burger header with the stacked name, three-level sand footer, `HouseHero` full-screen photos, `Walk`, `QuoteCarousel`. Only the rooms (`/rooms`, Love/Joy/Bliss + the whole house from `lib/stays.ts`) and the hero photo differ. `/stay` redirects to `/rooms`. Old token names (plaster, cobalt…) map to the riad colours in `tailwind.config.ts`.
-- Photos in `public/photos` are Jacqueline's own; still missing: courtyard, roof terrace, library (in Drive, HEIC).
+- Photos in `public/photos` are Jacqueline's own; courtyard and library added to /the-house (5 Dec 2026); still missing: roof terrace. Bathroom photos (5 Dec 2026) not used: drab, toilet seat up.
 
 ## House rules (every site)
 - Text is never light grey: ink at full strength; smaller, never paler.
