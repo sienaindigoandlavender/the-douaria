@@ -66,7 +66,7 @@ export default function PressRelease() {
             <h2 className="house font-light text-[clamp(1.8rem,3.4vw,3rem)] leading-tight">Address and map</h2>
             <p className="mt-6 text-[1.15rem] leading-[1.6] mb-2">Riad di Siena II<br />35 Derb Fhal Zefriti, Quartier Laksour<br />Medina, 40000 Marrakech, Morocco</p>
             <p className="text-[1rem]">{LAT}, {LNG} · <a href={GMAPS} className="link-house">Open in Google Maps</a></p>
-            <p className="mt-8 text-[1rem]">Press contact: Jacqueline Ng, owner · <Link href="/contact" className="link-house">Contact</Link></p>
+            <p className="mt-8 text-[1rem]">Press contact: Jacqueline P. Ng, owner · <Link href="/contact" className="link-house">Contact</Link></p>
           </div>
           <div className="md:col-span-8">
             <div className="aspect-[4/3] w-full border border-ink">
